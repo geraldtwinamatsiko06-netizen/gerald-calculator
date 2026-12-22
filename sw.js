@@ -1,4 +1,4 @@
-const CACHE_NAME = "calcpro-sc500-v1";
+const CACHE_NAME = "Gerard calcpro-sc500-v1";
 const APP_FILES = [
   "./",
   "./index.html",
