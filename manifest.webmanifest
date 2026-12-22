@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "CalcPro SC-500 Scientific Calculator",
-  "short_name": "CalcPro SC-500",
+  "name": "Gerard CalcPro SC-500 Scientific Calculator",
+  "short_name": "Gerard CalcPro SC-500",
   "description": "Scientific calculator with offline support and saved history.",
   "start_url": "./",
   "scope": "./",
